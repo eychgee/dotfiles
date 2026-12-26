@@ -62,7 +62,7 @@ set foldcolumn=1
 
 "Colors and Fonts
 syntax enable
-colorscheme slate
+colorscheme sorcerer
 set background=dark
 
 "Markdown support
@@ -79,6 +79,8 @@ autocmd BufRead,BufNewFile *.md set spell
 "   Ps = 6  -> steady bar (xterm).
 "TMUX support
 set mouse=a
-let &t_SI = "\<Esc>[6 q"
-let &t_SR = "\<Esc>[4 q"
-let &t_EI = "\<Esc>[2 q"
+let &t_SI = "\<Esc>[5 q"
+let &t_SR = "\<Esc>[3 q"
+let &t_EI = "\<Esc>[1 q"
+
+let &t_te .= "\<Esc>[0 q"

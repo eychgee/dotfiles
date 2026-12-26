@@ -27,3 +27,18 @@ fi
 
 # Python
 alias uvsa="uv sync --all-extras --all-groups --active" 
+
+# bat(cat) if available
+if command -v batcat 2>&1 >/dev/null
+then
+    alias bat="batcat"
+
+    # use for man pager
+    export MANPAGER="batcat -plman"
+
+    # use for help text
+    alias bathelp='bat --plain --language=help'
+    help() {
+        "$@" --help 2>&1 | bathelp
+    }
+fi
