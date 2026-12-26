@@ -1,0 +1,36 @@
+# general
+shell-integration = bash 
+window-height = 80
+window-width = 50
+font-size = 14
+
+# audio
+bell-features = title,border,audio
+bell-audio-path = "~/Desktop/prepotente.mp3"
+
+# styling
+title = "hack.exe"
+theme = Catppuccin Macchiato
+window-decoration = auto
+window-theme = ghostty
+window-title-font-family = "Mona Sans"
+
+# cursor
+cursor-color = limegreen
+cursor-opacity = 0.8
+cursor-click-to-move = true
+cursor-style = bar
+cursor-style-blink = true 
+
+# background
+background-opacity = 0.98
+background-blur = 100
+
+# pattern
+link-url = true
+tab-inherit-working-directory = true
+window-inherit-working-directory = true
+split-inherit-working-directory = true
+
+# keybinds/actions
+#keybind = all:f3=search
